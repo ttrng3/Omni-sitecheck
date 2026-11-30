@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-23T15:56:56Z",
- "currentWeek": "Nov W3 ’26",
+ "generated": "2026-11-30T15:52:40Z",
+ "currentWeek": "Nov W4 ’26",
  "detail": {
   "Nov W4 ’25": "2025-11-W4",
   "Dec W1 ’25": "2025-12-W1",
@@ -48,7 +48,8 @@
   "Oct W5 ’26": "2026-10-W5",
   "Nov W1 ’26": "2026-11-W1",
   "Nov W2 ’26": "2026-11-W2",
-  "Nov W3 ’26": "2026-11-W3"
+  "Nov W3 ’26": "2026-11-W3",
+  "Nov W4 ’26": "2026-11-W4"
  },
  "history": [
   {
@@ -506,11 +507,21 @@
    "week": "Nov W3 ’26",
    "src": "2026-11-W03_Sitecheck.xlsx",
    "laR": 38,
-   "vnR": 0,
+   "vnR": 36,
    "laO": 14,
    "vnO": 0,
    "verified": false,
-   "note": "TH 23/11: LA nêu 38 / tồn 14. VINH BỎ TRỐNG: ô số nêu của Vinh trong TH để trống và file chỉ có 2 sheet (TH, “Eco LA”) — không có sheet Vinh nào. ⚠ vnR=0 và vnO=0 ở tuần này nghĩa là “KHÔNG CÓ BÁO CÁO”, KHÔNG phải “Vinh nêu 0 đầu việc” — đừng đọc cột Vinh tuần này như một tuần sạch. Tuần dữ liệu Vinh thật gần nhất là tuần 46 (09–15/11) = Nov W2; tới 23/11 Vinh đã 1 tuần không nộp. ✓ĐC Long An 38 dòng chi tiết = 38 TH, khớp tuyệt đối, đọc được ngay lần đọc đầu. ⚠ TỒN 14 KHÔNG TRUY ĐƯỢC: chỉ 5 dòng ghi “Đang xử lý” (K60, K62 trước căn dơ; K32 standee bị nhào nát; đường A3 đường dơ; đường vào SBH chưa có giấy kiểm nghiệm) cộng 1 dòng bỏ trống ô Tình trạng (NVS trong SBH thiếu đèn — “dây chờ đèn, thuộc của nhà thầu thi công”) = nhiều nhất 6, so với 14 ở TH. Ba tuần liền số tồn TH của Long An không truy được về dòng: W1 0–7 so với 17, W2 10 so với 18, W3 5–6 so với 14. ⚠ 10 dòng KT cuối sheet (dòng 29–38) bị ĐẢO CỘT Phương án ↔ Tình trạng trong file nguồn: ô Phương án ghi “Đã hoàn thành”, ô Tình trạng ghi việc đã làm (“Chỉnh lại đèn ngã”). Đã gán về đúng trường, giữ nguyên chữ, không sửa nội dung — cùng lỗi đã gặp ở Sep W4. ⚠ Dòng 22 (Đường A3) bỏ trống ô Phương án, nội dung phương án nằm lệch sang cột “Hình ảnh hoàn thành”: “quét dọn cát hằng ngày và nhờ BCX xịt rửa đường hỗ trợ”; schema tuần không có trường đó nên lưu ở note này. ⚠ Dòng 30 bỏ trống ô Vị trí/khu vực và trùng nội dung với dòng 29 (“Đèn bị ngã”, cùng BP KT, cùng phương án) — giữ nguyên, không tự điền. ⚠ AN TOÀN: hai việc chưa xong đều ở khu sảnh bán hàng đang đón khách — “Đường vào SBH — Chưa có giấy kiểm nghiệm” vẫn Đang xử lý (đang chờ nhận giấy kiểm định), và “NVS trong sbh — thiếu đèn” không có tình trạng, lý do ghi là dây chờ đèn thuộc nhà thầu thi công. verified=false vì Vinh không có báo cáo và 8 tồn của Long An không truy được."
+   "note": "TH 23/11: LA nêu 38 / tồn 14. VINH BỎ TRỐNG: ô số nêu của Vinh trong TH để trống và file chỉ có 2 sheet (TH, “Eco LA”) — không có sheet Vinh nào. ⚠ vnR=0 và vnO=0 ở tuần này nghĩa là “KHÔNG CÓ BÁO CÁO”, KHÔNG phải “Vinh nêu 0 đầu việc” — đừng đọc cột Vinh tuần này như một tuần sạch. Tuần dữ liệu Vinh thật gần nhất là tuần 46 (09–15/11) = Nov W2; tới 23/11 Vinh đã 1 tuần không nộp. ✓ĐC Long An 38 dòng chi tiết = 38 TH, khớp tuyệt đối, đọc được ngay lần đọc đầu. ⚠ TỒN 14 KHÔNG TRUY ĐƯỢC: chỉ 5 dòng ghi “Đang xử lý” (K60, K62 trước căn dơ; K32 standee bị nhào nát; đường A3 đường dơ; đường vào SBH chưa có giấy kiểm nghiệm) cộng 1 dòng bỏ trống ô Tình trạng (NVS trong SBH thiếu đèn — “dây chờ đèn, thuộc của nhà thầu thi công”) = nhiều nhất 6, so với 14 ở TH. Ba tuần liền số tồn TH của Long An không truy được về dòng: W1 0–7 so với 17, W2 10 so với 18, W3 5–6 so với 14. ⚠ 10 dòng KT cuối sheet (dòng 29–38) bị ĐẢO CỘT Phương án ↔ Tình trạng trong file nguồn: ô Phương án ghi “Đã hoàn thành”, ô Tình trạng ghi việc đã làm (“Chỉnh lại đèn ngã”). Đã gán về đúng trường, giữ nguyên chữ, không sửa nội dung — cùng lỗi đã gặp ở Sep W4. ⚠ Dòng 22 (Đường A3) bỏ trống ô Phương án, nội dung phương án nằm lệch sang cột “Hình ảnh hoàn thành”: “quét dọn cát hằng ngày và nhờ BCX xịt rửa đường hỗ trợ”; schema tuần không có trường đó nên lưu ở note này. ⚠ Dòng 30 bỏ trống ô Vị trí/khu vực và trùng nội dung với dòng 29 (“Đèn bị ngã”, cùng BP KT, cùng phương án) — giữ nguyên, không tự điền. ⚠ AN TOÀN: hai việc chưa xong đều ở khu sảnh bán hàng đang đón khách — “Đường vào SBH — Chưa có giấy kiểm nghiệm” vẫn Đang xử lý (đang chờ nhận giấy kiểm định), và “NVS trong sbh — thiếu đèn” không có tình trạng, lý do ghi là dây chờ đèn thuộc nhà thầu thi công. verified=false vì Vinh không có báo cáo và 8 tồn của Long An không truy được. ⚠ CẬP NHẬT 30/11: file tuần sau (2026-11-W04_Sitecheck.xlsx) có cột “Tổng số đầu việc tuần 03 tháng 11” ghi Vinh 36. Đã sửa vnR của tuần này từ 0 thành 36 theo cột đó — số 0 ban đầu là vì TH của file W03 để trống ô Vinh và file không có sheet Vinh nào, nên 0 nghĩa là “không có báo cáo”, không phải “Vinh nêu 0 việc”. Chi tiết dòng của Vinh tuần này vẫn KHÔNG CÓ (detail chỉ có 38 dòng Long An), nên vnR=36 là số ~ (đọc từ cột tổng của file tuần sau), KHÔNG phải ✓ĐC truy được về dòng. vnO giữ 0 vì file W04 chỉ có một cột tồn “đến nay”, không có cột tồn riêng cho tuần 03."
+  },
+  {
+   "week": "Nov W4 ’26",
+   "src": "2026-11-W04_Sitecheck.xlsx",
+   "laR": 30,
+   "vnR": 31,
+   "laO": 25,
+   "vnO": 0,
+   "verified": true,
+   "note": "TH 30/11: LA nêu 30 / tồn 25, Vinh nêu 31 / tồn 0, tổng 61 / tồn 25 (✓ĐC khớp SUM trong file). ✓ĐC TUẦN ĐỐI CHIẾU SẠCH NHẤT KỂ TỪ Oct W5: cả hai sheet chi tiết đọc được ngay lần đọc đầu VÀ cả bốn con số đều truy được về dòng cụ thể — Long An 30 dòng = 30 TH, Vinh 31 dòng = 31 TH, tổng 61 dòng = 61 TH; tồn Long An 25 = 30 dòng trừ 5 dòng “Đã hoàn thành” (24 dòng ghi rõ “Đang xử lý” + 1 dòng bỏ trống ô Tình trạng — Khu Eco Bazaar, bao tay đã qua sử dụng bị vứt rải rác), đúng 25 như TH; cả 31 dòng Vinh ghi “Hoàn thành” = đúng 0 tồn như TH. Ba tuần Nov W1–W3 tồn Long An không truy được về dòng, tuần này truy được hết. ⚠ PHÁT HIỆN LỚN NHẤT — LONG AN GẦN NHƯ KHÔNG ĐÓNG ĐƯỢC VIỆC NÀO: 25/30 đầu việc còn mở, tỷ lệ hoàn thành chỉ 16,7% (5/30) so với 63,2% (24/38) tuần trước. VÀ KHÔNG MỘT DÒNG MỞ NÀO CÓ PHƯƠNG ÁN: cả 25 dòng chưa hoàn thành đều BỎ TRỐNG ô “Phương án xử lý”; chỉ 5 dòng có phương án và cả 5 đều đã xong. Tức tuần này sheet Long An ghi nhận lỗi nhưng không ghi cách xử lý — khác hẳn các tuần trước, khi hầu hết dòng mở vẫn có phương án. ⚠ AN TOÀN ĐIỆN — 7/7 dòng Kỹ Thuật của Long An đều mở và đều không có phương án: 2 dòng “dây điện hở” (gần đèn bước dặm; đường biên nhà Mẫu), “Tủ điện không có biển cảnh báo” (Villa3), 2 dòng “Đèn chiếu cây bị rớt” (CVTT; đường biên nhà Mẫu), “Nắp đèn bị hở” (bãi xe nhà Đa Năng), “Đèn chiếu sáng cột dây gia cố nắp không đảm bảo mỹ quan” (Villa1). Dây điện hở trong khu dân cư để mở không phương án là việc gấp nhất tuần này. ⚠ 11 dòng CSCD & QLTI của Long An được viết ở dạng LỖI CỦA NHÂN VIÊN chứ không phải hiện trạng hiện trường: “không nhắc nhở cư dân để đồ đúng quy định…”, “không nhắc cư dân dọn dẹp chậu cây…”, “không nhắc cư vệ sinh định kì trước căn” — cả 11 dòng đều mở, không phương án. Cách ghi này khác các tuần trước nên không so sánh trực tiếp khối CSCD với chuỗi cũ được; giữ nguyên văn, không diễn giải lại. ⚠ VINH TUẦN 03/11 XUẤT HIỆN MUỘN: cột “Tổng số đầu việc tuần 03 tháng 11” trong CHÍNH file này ghi Vinh 36, trong khi Nov W3 đã publish vnR=0 vì file W03 không có sheet Vinh nào và ô TH của Vinh để trống. Đã sửa Nov W3 thành vnR=36 theo cột này (xem note tuần đó); chi tiết dòng của Vinh W03 vẫn KHÔNG CÓ. ⚠ Trùng dòng: Long An 1 cặp trùng khít (K7 “không nhắc nhở cư dân để đồ đúng quy định…” ×2); Vinh 1 cặp trùng khít (The Campus “Xe Công Nhân Đậu Sai Quy Định” ×2) và 3 dòng y hệt nhau “Block 5A — Hỗ trợ cư dân nhận bàn giao nhà” ×3 (có thể là 3 cư dân khác nhau nên không gộp). Giữ nguyên, không gộp — trùng trong nguồn là một phát hiện. ⚠ Long An: 2 dòng bỏ trống ô Vị trí/khu vực (“Xe điện chở khách dơ”, “Yên xe bị rách”, đều của BP AN) và cột Ghi chú trống toàn bộ — giữ nguyên, không tự điền. ✓ĐC Vinh tuần này không còn ô “Bộ phận” nào ghi tên nhân sự (tuần thứ 2 liên tiếp), nên không phải ẩn tên ô nào. ✓ĐC 3 cột tuần cũ trong chính file này đọc đúng 47/39 (tuần 01/11), 42/48 (tuần 02/11) và 38 cho Long An (tuần 03/11), khớp số đã publish, nên cột tổng là đáng tin. ⚠ TÌM FILE: sharepoint_search KHÔNG trả về file tuần này (chỉ thấy W01-02 và W03) — phải liệt kê thẳng thư mục THÁNG 11 mới thấy file W04. Lần sau, nếu search báo “không có tuần mới” thì vẫn phải liệt kê thư mục trước khi kết luận là tuần quiet. Điểm cần chú ý: khối lượng nêu giảm ở cả hai site (LA 38→30 −21,1%; Vinh 36→31 −13,9%; tổng 74→61 −17,6%) nhưng tồn tăng 14→25 (+78,6%); tỷ lệ hoàn thành toàn khối 59,0% (36/61) so với 81,1% tuần trước, và TOÀN BỘ 25 tồn nằm ở Long An."
   }
  ]
 }
