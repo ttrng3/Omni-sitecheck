@@ -1,0 +1,538 @@
+[
+ {
+  "site": "Long An",
+  "area": "Đường dạo htn",
+  "issue": " sau V1 nhiều lá cây khô",
+  "dept": "MTĐT",
+  "action": "vệ sinh",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường vào nhà mẫu ",
+  "issue": "nhiều lá cây khô",
+  "dept": "MTĐT",
+  "action": "vệ sinh ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường dạo htn gần bãi tập gym. ",
+  "issue": "Túi rác để mất thẩm mỹ",
+  "dept": "MTĐT",
+  "action": "vệ sinh ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường vào nhà mẫu ",
+  "issue": "nhiều lá cây khô",
+  "dept": "MTĐT",
+  "action": "vệ sinh ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường dạo HTN ",
+  "issue": " giai đoạn 2 rác chưa đc thu gôm",
+  "dept": "MTĐT",
+  "action": "vệ sinh ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "PK1",
+  "issue": "Nhiều lá cây khô ",
+  "dept": "MTĐT",
+  "action": "vệ sinh",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường dạo HTN",
+  "issue": " giai đoạn 2 nhiều lá cây khô",
+  "dept": "MTĐT",
+  "action": "vệ sinh",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "CV HTN ",
+  "issue": "giai đoạn 2 nhiều lá cây khô",
+  "dept": "MTĐT",
+  "action": "vệ sinh",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "K27",
+  "issue": "Gạch trước căn bị dơ",
+  "dept": "CSCD & TI",
+  "action": "Đã nhắc nhở khách hàng vệ sinh",
+  "status": "Đang xử lý"
+ },
+ {
+  "site": "Long An",
+  "area": "K32",
+  "issue": "Biển quảng cáo bị rách",
+  "dept": "CSCD & TI",
+  "action": "Đã xử lý biển QC",
+  "status": "Đã xử lý"
+ },
+ {
+  "site": "Long An",
+  "area": "K33",
+  "issue": "Gạch trước căn bị dơ",
+  "dept": "CSCD & TI",
+  "action": "Đã nhắc nhở khách hàng vệ sinh ",
+  "status": "Đang xử lý"
+ },
+ {
+  "site": "Long An",
+  "area": "K34",
+  "issue": "Gạch trước căn bị dơ",
+  "dept": "CSCD & TI",
+  "action": "Đã nhắc nhở khách hàng vệ sinh ",
+  "status": "Đang xử lý"
+ },
+ {
+  "site": "Long An",
+  "area": "Khu sự kiện",
+  "issue": "Xích đu có dấu hiệu bị nứt",
+  "dept": "CSCD & TI",
+  "action": "đã liên hệ BKD, xử lý",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Khu sự kiện",
+  "issue": "Xích đu có dấu hiệu bị nứt , gãy",
+  "dept": "CSCD & TI",
+  "action": "đã liên hệ BKD, xử lý",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Khu sự kiện",
+  "issue": "Chân xích đu bị gãy",
+  "dept": "CSCD & TI",
+  "action": "gắn lại ốc",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Hồ bơi nhà Đa Năng",
+  "issue": "rác , cặn nhiều",
+  "dept": "CSCD & TI",
+  "action": "vệ sinh hồ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Hồ bơi sau Villa",
+  "issue": "rác , cặn nhiều",
+  "dept": "CSCD & TI",
+  "action": "vệ sinh hồ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "KVC CVTT",
+  "issue": "Có dấu hiệu bị tróc sơn",
+  "dept": "CSCD & TI",
+  "action": "đã kiểm tra",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "KVC CVTT",
+  "issue": "Dây bị đứt",
+  "dept": "CSCD & TI",
+  "action": "cột lại dây",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường A37",
+  "issue": "Cây giá đỡ camera bị tróc sơn",
+  "dept": "KT",
+  "action": "sơn lại trụ camera",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường A37",
+  "issue": "Đèn chiếu sáng bị tróc sơn",
+  "dept": "KT",
+  "action": "Trụ đèn đang liên hệ nhà thầu để lấy sơn",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "CVTT",
+  "issue": "Tủ điện bị rỉ sét",
+  "dept": "KT",
+  "action": " do ron cao su bị oxi hóa không phải rỉ sét",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Đường dạo HTN",
+  "issue": "Đèn chiếu sáng nắp điện chưa đậy kín",
+  "dept": "KT",
+  "action": "Bắt lại nắp trụ đèn",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "CVTT",
+  "issue": "Đèn chiếu cây bị rớt ốc",
+  "dept": "KT",
+  "action": "chỉnh lại đèn ngã",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Gần bãi ô tô",
+  "issue": "Tủ điện chưa có biển cảnh báo",
+  "dept": "KT",
+  "action": "dán biển cảnh báo tủ điện",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "SBH",
+  "issue": "Dây đèn bị đứt",
+  "dept": "KT",
+  "action": "Nối lại dây đèn pingpong",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Bình PCCC nội khu Bazaar",
+  "issue": "Bảng checklist bị rách ",
+  "dept": "AN",
+  "action": "Thay checklist",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Trước vp AN ",
+  "issue": "sạc xe không đúng quy định ",
+  "dept": "AN",
+  "action": "Đã xử lý ",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Trước vp AN ",
+  "issue": "xô,khăn để không đúng quy định ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Trước vp AN ",
+  "issue": "Ống dây điện,bêh gỗ để giữa đường gây mất mỹ quan",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Trước vp AN ",
+  "issue": "Chậu cây còn rác,dây điện ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Trước vp AN ",
+  "issue": "thùng rác đầy ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "PK3 ",
+  "issue": "không nhắc nhở công nhân đậu xe đúng nơi quy định ",
+  "dept": "AN",
+  "action": "Đã nhắc nhở",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "chốt PK3",
+  "issue": "chìa khóa,dây điện chưa gọn gàng ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "chốt PK3",
+  "issue": "Kính dơ ",
+  "dept": "AN",
+  "action": "Đã lau dọn",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "chốt PK1",
+  "issue": "ly nước,khăn để bừa gây mất mỹ quan ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Sau bờ HTN ",
+  "issue": "không nhắc nhở công nhân đậu xe đúng nơi quy định ",
+  "dept": "AN",
+  "action": "Đã nhắc nhở",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "bãi xe NDN ",
+  "issue": "không nhắc nhở công nhân đậu xe đúng nơi quy định ",
+  "dept": "AN",
+  "action": "Đã nhắc nhở",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "bãi xe NDN ",
+  "issue": "xe đạp,rổ xe hư để không đúng chỗ gây mất mỹ quan ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "bãi xe NDN ",
+  "issue": "Dù để không đúng chỗ ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "Chốt 3",
+  "issue": "bình nước,xô nước để không ngỗn ngang gây mất mỹ quan ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Long An",
+  "area": "xe tuktuk ",
+  "issue": "xe bụi,chai nhựa các vật dụng bừa bộn ",
+  "dept": "AN",
+  "action": "Đã dọn dẹp",
+  "status": "Đã hoàn thành "
+ },
+ {
+  "site": "Vinh",
+  "area": "Central Plaza",
+  "issue": "Nhà thầu thi công làm bận đường",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "The Garden",
+  "issue": "Nhà thầu thi công làm bận đường",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "The Garden",
+  "issue": "Xe nhà thầu BXD làm bận đường",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "The Campus",
+  "issue": "Xe Cư Dân Đậu Sai Quy Định",
+  "dept": "An ninh",
+  "action": "Njhắc nhở cư dân",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "The Garden",
+  "issue": "Xe Nha thầu đậu sai quy định",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Công Viên Hồ Thiên Nga",
+  "issue": "Khu vực trò chơi bị hư hỏng",
+  "dept": "Kỹ thuật",
+  "action": "Nhắc Nhở BPKT xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Central Plaza",
+  "issue": "Nhà thầu tập kết rác không đúng quy định",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Công Viên Hồ Thiên Nga",
+  "issue": "Xe Nha thầu đậu sai quy định",
+  "dept": "An ninh",
+  "action": "Nhắc nhở nhà thầu xử lý",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "The Garden",
+  "issue": "Xe Cư Dân Đậu Sai Quy Định",
+  "dept": "An ninh",
+  "action": "Njhắc nhở cư dân",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Hầm B1 CT01",
+  "issue": "Cư dân làm hỏng Barie",
+  "dept": "An ninh",
+  "action": "Yêu cầu cư dân khắc phục",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Hầm B1 CT01",
+  "issue": "Camera làn xe máy bị mờ không đọc được biển số",
+  "dept": "An ninh",
+  "action": "Báo Kỹ thuật khắc phục",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "P1T9 CT01",
+  "issue": "Tay nắm cửa nhà rác nhả vít",
+  "dept": "An ninh",
+  "action": "Báo Kỹ thuật khắc phục",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "Hầm B1 CT01",
+  "issue": "Lỗi đèn báo lốt ô tô",
+  "dept": "An ninh",
+  "action": "Báo Kỹ thuật khắc phục",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "P1T25 CT01",
+  "issue": "Lỗi đầu báo cháy trong nhà rác",
+  "dept": "An ninh",
+  "action": "Báo Kỹ thuật khắc phục",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CE",
+  "issue": "Trong quá trình kiểm tra trước bàn giao, phát hiện cửa kính thủy lực bị vỡ ",
+  "dept": "BG&QLTC",
+  "action": "Thay thế cửa kính mới ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CE1-09A",
+  "issue": "Vật liệu thi công trong quá trình xây dựng tập kết không đúng vị trí",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp sạch sẽ ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "TG7-40",
+  "issue": "",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp vệ sinh phía sau căn hộ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CE5-20",
+  "issue": "",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp vệ sinh phía trước căn hộ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "QT1-03",
+  "issue": "Vật liệu thi công trong quá trình xây dựng tập kết không đúng vị trí",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp sạch sẽ ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CT1",
+  "issue": "Vật liệu thi công trong quá trình xây dựng tập kết không đúng vị trí",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp sạch sẽ ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CT1",
+  "issue": "Bọc cửa sai quy định ",
+  "dept": "BG & QLTC",
+  "action": "Tháo bọc cửa",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CT1",
+  "issue": "Vật liệu thi công trong quá trình xây dựng tập kết không đúng vị trí",
+  "dept": "BG&QLTC",
+  "action": "Dọn dẹp sạch sẽ ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "CT01",
+  "issue": "Vỉa hè bẩn",
+  "dept": "Môi trường đô thị",
+  "action": "Vệ sinh sạch sẽ ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "QTAS",
+  "issue": "Đá cảnh quan rêu bẩn",
+  "dept": "Môi trường đô thị",
+  "action": "vệ sinh sạch sẽ",
+  "status": "Hoàn thành"
+ },
+ {
+  "site": "Vinh",
+  "area": "QTAS",
+  "issue": "Bể tràn bẩn",
+  "dept": "Môi trường đô thị",
+  "action": "Vệ sinh sạch sẽ",
+  "status": "Hoàn thành"
+ }
+]
